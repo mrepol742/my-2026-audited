@@ -1,0 +1,317 @@
+[
+  {
+    "id": "R-01",
+    "title": "DevPulse takes WakaTime stats further",
+    "category": "community",
+    "date": {
+      "value": "2026-03-01",
+      "precision": "day",
+      "note": "The day the public repository was created."
+    },
+    "claim": "I started DevPulse, an ambitious Hall of Codes project that builds on WakaTime coding data and adds leaderboards, team boards and deeper stats than the usual dashboard.",
+    "exception": "I started on Supabase because it was the faster way to begin. Then maintenance became the problem, with latency and difficult migrations. On July 28 I moved the database to MySQL with Prisma and switched sign-in to NextAuth. On August 16 I was still fixing a WakaTime sync problem.",
+    "managementResponse": "Choosing the tech stack carefully at the start saves far more time than migrating later. I also learned to control pull request quality: every change should move the project toward its goal, or it turns into a pile of everyone's patches.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "DevPulse repository",
+        "url": "https://github.com/hallofcodes/devpulse",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "DevPulse live site",
+        "url": "https://devpulse.hallofcodes.org",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "commit",
+        "label": "b349a86: Supabase to MySQL with Prisma",
+        "url": "https://github.com/hallofcodes/devpulse/commit/b349a8693dafcc5139f23f544a122c096b0156b1",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "commit",
+        "label": "06f2b2a: WakaTime sync fix",
+        "url": "https://github.com/hallofcodes/devpulse/commit/06f2b2ab6dc5ffb154cfdc169d36863e940d28df",
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-02",
+    "title": "Hall of Codes gets a new site and a .org",
+    "category": "community",
+    "date": { "value": "2026-05", "precision": "month" },
+    "claim": "Hall of Codes, the developer community I founded, got a redesigned website, a LinkedIn page and its own address, hallofcodes.org. The .org is the part I am proudest of: it gives us one permanent home instead of moving between free hosts.",
+    "exception": "We had relied on free hosting addresses for too long. Addresses ending in .vercel.app, .netlify.app or .github.io work, but they are harder to type and look less professional. Someone else could also have bought hallofcodes.org, or a name close to it, before we did.",
+    "managementResponse": "A domain gives a community an identity, and an identity is something an organization can support. A sponsor now covers the domain costs for us, which has helped enormously.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Hall of Codes history, May 2026 entry",
+        "url": "https://www.hallofcodes.org/about",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Website repository",
+        "url": "https://github.com/hallofcodes/hallofcodes",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Hall of Codes sponsors",
+        "url": "https://www.hallofcodes.org/community",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "screenshot",
+        "label": "Hall of Codes about page",
+        "image": {
+          "src": "/evidence/hall-of-codes.webp",
+          "alt": "Hall of Codes about page with a terminal listing milestones from 2019 to the 2026 redesign and .org launch",
+          "width": 1200,
+          "height": 588
+        },
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-03",
+    "title": "An old laptop becomes my server",
+    "category": "infrastructure",
+    "date": { "value": "2026-07-08", "precision": "day" },
+    "claim": "I started running my own server on an old laptop with 8 GB of RAM and a two-core CPU, using Arch Linux and a Cloudflare Tunnel. It grew to host staging, production, databases and Node processes.",
+    "exception": "I built a management system to look after the server, and it became one more system to look after. I stopped using it and deleted it. Apache, database, permission and tunnel problems were also mine to fix.",
+    "managementResponse": "Self-hosting still suits me better than renting a server, but the power, the internet connection, the SSD and the laptop can all fail. Managed hosting hides those problems. Fixing them myself taught me how deployed software really runs.",
+    "basis": "public-source",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Post: Three Months of Running My Own Server on an Old Laptop (Oct 4)",
+        "url": "https://blog.melvinjonesrepol.com/posts/three-months-of-running-my-own-server-on-an-old-laptop",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Post: the original setup (Jul 9)",
+        "url": "https://blog.melvinjonesrepol.com/posts/turning-an-old-laptop-into-a-production-web-server-with-cloudflare-tunnel",
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-04",
+    "title": "Webvium.com is finally mine",
+    "category": "webvium",
+    "date": {
+      "value": "2026-08",
+      "precision": "month",
+      "note": "My September 14 post says I bought it \"last month\"."
+    },
+    "claim": "I bought webvium.com, the address that was already taken when I started the browser in 2018.",
+    "exception": "Someone else held the domain for years, so Webvium lived at other addresses.",
+    "managementResponse": "Check again now and then. I searched for it on a whim and it was available.",
+    "basis": "public-source",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Post: After Years, Webvium.com Is Finally Ours (Sep 14)",
+        "url": "https://blog.melvinjonesrepol.com/posts/after-years-webvium-dot-com-is-finally-ours",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "webvium.com",
+        "url": "https://www.webvium.com",
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-05",
+    "title": "AISkillHub launches quietly",
+    "category": "ai",
+    "date": {
+      "value": "2026-09",
+      "precision": "month",
+      "note": "My own statement. The site does not publish a launch date."
+    },
+    "claim": "I launched AISkillHub without an announcement: one central community for sharing AI skills, prompts and agents, instead of relying on a fork of every repository. Agents can search it and install from it over MCP.",
+    "exception": "The problem came first. I kept seeing people share skills, agents and automations everywhere: different repositories, folders and platforms, Facebook posts and loose links. It was too much to keep track of. AISkillHub is my answer, and it is not finished: card checkout and reviews are still on the roadmap.",
+    "managementResponse": "Sharing works better when an agent can do the finding. With one central place, your own AI agent connects over MCP and discovers ready-made prompts, agents and skills right away. There is no repository to hunt for, star or clone first.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "AISkillHub",
+        "url": "https://aiskillhub.dev",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Roadmap: what is live and what is not",
+        "url": "https://aiskillhub.dev/roadmap",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Post: AISkillHub Is Changing the Agent Game (Nov 4)",
+        "url": "https://blog.melvinjonesrepol.com/posts/aiskillhub-is-changing-the-agent-game-stop-building-everything-from-scratch",
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-06",
+    "title": "Webvium starts over under a new package name",
+    "category": "webvium",
+    "date": { "value": "2026-09", "precision": "month" },
+    "claim": "I redesigned Webvium Browser, changed its Android package name from com.mrepol742.webvium to com.webvium.browser and replaced its signing key.",
+    "exception": "This was not a free choice. The old listing was published from another Google Play account. After account issues I had to open a new one, and a package name that is already used cannot be published again.",
+    "managementResponse": "I moved to a com.webvium naming scheme for the whole family, so the VPN changed its package name too.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Webvium Browser changelog, September 2026",
+        "url": "https://www.webvium.com/browser/changelog",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Post: A Fresh Coat of Paint, Some New Domains, and a Lot of Cleanup (Sep 20)",
+        "url": "https://blog.melvinjonesrepol.com/posts/a-fresh-cost-of-paint-some-new-domains-and-a-lot-of-cleanup",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "screenshot",
+        "label": "The redesigned Webvium site",
+        "image": {
+          "src": "/evidence/webvium-browser.webp",
+          "alt": "Webvium Browser page reading A whole browser in 600 KB, with two phone screenshots",
+          "width": 1200,
+          "height": 588
+        },
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-07",
+    "title": "Webvium Browser returns to Google Play",
+    "category": "webvium",
+    "date": {
+      "value": "2026-11-09",
+      "precision": "day",
+      "note": "Taken from the data in the Google Play listing."
+    },
+    "claim": "Webvium Browser is back on Google Play under Repol Industries, and by December 31 the listing showed more than 1,000 downloads.",
+    "exception": "It is a new app as far as Android is concerned. It installs beside the older Webvium instead of updating it, so the old listing's users did not come along automatically.",
+    "managementResponse": "Keep it small and let feedback decide what comes next. I don't want to add features just to make the changelog look busy.",
+    "basis": "public-source",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Webvium Browser on Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.webvium.browser",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Post: Webvium Browser Reaches 1K+ Downloads (Dec 27)",
+        "url": "https://blog.melvinjonesrepol.com/posts/webvium-vpn-is-now-available-on-uptodown-while-webvium-browser-reaches-1k-downlo",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "screenshot",
+        "label": "Google Play listing",
+        "image": {
+          "src": "/evidence/google-play.webp",
+          "alt": "Google Play listing for Webvium Browser by Repol Industries showing 1K+ downloads",
+          "width": 1200,
+          "height": 588
+        },
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-08",
+    "title": "Webvium VPN is rebuilt, but not on Google Play",
+    "category": "webvium",
+    "date": { "value": "2026-12-10", "precision": "day" },
+    "claim": "I rebuilt Webvium VPN from scratch. It shares no code with the 2021 app, and the download went from 7 MB to 200 KB.",
+    "exception": "It is only on Uptodown. Google Play requires an organization account for VPN apps, and mine is a personal account.",
+    "managementResponse": "The biggest obstacle was the paperwork, not the code. I would rather meet the business, tax and compliance requirements properly than rush a registration.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Webvium VPN changelog, December 10, 2026",
+        "url": "https://www.webvium.com/vpn/changelog",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Webvium VPN on Uptodown",
+        "url": "https://webvium-vpn.en.uptodown.com/android",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Post: Webvium VPN Is Now Available on Uptodown (Dec 27)",
+        "url": "https://blog.melvinjonesrepol.com/posts/webvium-vpn-is-now-available-on-uptodown-while-webvium-browser-reaches-1k-downlo",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "screenshot",
+        "label": "Webvium VPN page",
+        "image": {
+          "src": "/evidence/webvium-vpn.webp",
+          "alt": "Webvium VPN page reading A VPN app in 200 KB, with a Get it on Uptodown button",
+          "width": 1200,
+          "height": 588
+        },
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "R-09",
+    "title": "Repol Industries goes on the products",
+    "category": "company",
+    "date": { "value": "2026", "precision": "year" },
+    "claim": "The name Repol Industries came into use as the publisher of Webvium and AISkillHub.",
+    "exception": "I planned it back in 2024. Technical difficulties slowed it down, and it took two years to appear on a product.",
+    "managementResponse": "The reasons for it did not change: keep the products legally separate from me, and have a publisher name that reads professionally on an app store.",
+    "basis": "both",
+    "visibility": "public",
+    "evidence": [
+      {
+        "kind": "link",
+        "label": "Repol Industries timeline",
+        "url": "https://www.repolindustries.com/about",
+        "checkedOn": "2026-12-31"
+      },
+      {
+        "kind": "link",
+        "label": "Repol Industries on Google Play",
+        "url": "https://play.google.com/store/apps/developer?id=Repol+Industries",
+        "checkedOn": "2026-12-31"
+      }
+    ]
+  }
+]

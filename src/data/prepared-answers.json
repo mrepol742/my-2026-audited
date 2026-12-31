@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Is Webvium VPN on Google Play?",
+    "answer": "No. It is only on Uptodown. Google Play requires an organization account for VPN apps, and Melvin's is a personal account.",
+    "citations": ["R-08"]
+  },
+  {
+    "question": "Why did Webvium change its package name?",
+    "answer": "The old listing was published from another Google Play account. After account issues, Melvin opened a new account and could not reuse the old package name, so the browser became com.webvium.browser.",
+    "citations": ["R-06"]
+  },
+  {
+    "question": "When did Webvium begin?",
+    "answer": "In 2018, as a small open-source Android browser called WebView, written on a phone to learn Java. It was rewritten and renamed Webvium in 2019.",
+    "citations": ["B-01", "B-02"]
+  },
+  {
+    "question": "What did Melvin build and then delete?",
+    "answer": "A management system for the server running on an old laptop. It became one more system to look after, so it was deleted.",
+    "citations": ["R-03"]
+  },
+  {
+    "question": "What is AISkillHub?",
+    "answer": "A central community for sharing AI skills, prompts and agents, launched without an announcement in September 2026. Agents can search it and install from it over MCP.",
+    "citations": ["R-05"]
+  },
+  {
+    "question": "What had to be replaced in DevPulse?",
+    "answer": "Its database. Supabase was faster to start with, but latency and difficult migrations made it hard to maintain, so DevPulse moved to MySQL with Prisma on July 28.",
+    "citations": ["R-01"]
+  }
+]

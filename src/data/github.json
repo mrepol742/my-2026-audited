@@ -1,0 +1,271 @@
+{
+  "user": "mrepol742",
+  "fetchedAt": "2026-12-30T20:40:31.059Z",
+  "totalContributions": 3176,
+  "months": [
+    {
+      "month": "2026-01",
+      "count": 127
+    },
+    {
+      "month": "2026-02",
+      "count": 224
+    },
+    {
+      "month": "2026-03",
+      "count": 425
+    },
+    {
+      "month": "2026-04",
+      "count": 334
+    },
+    {
+      "month": "2026-05",
+      "count": 310
+    },
+    {
+      "month": "2026-06",
+      "count": 182
+    },
+    {
+      "month": "2026-07",
+      "count": 415
+    },
+    {
+      "month": "2026-08",
+      "count": 229
+    },
+    {
+      "month": "2026-09",
+      "count": 226
+    },
+    {
+      "month": "2026-10",
+      "count": 331
+    },
+    {
+      "month": "2026-11",
+      "count": 146
+    },
+    {
+      "month": "2026-12",
+      "count": 227
+    }
+  ],
+  "days": [
+    1, 4, 1, 3, 1, 3, 7, 3, 2, 4, 1, 1, 8, 6, 9, 11, 2, 2, 4, 8, 3, 6, 5, 3, 6,
+    5, 3, 4, 9, 2, 0, 4, 11, 2, 10, 6, 13, 10, 2, 13, 12, 13, 17, 12, 6, 6, 11,
+    2, 2, 13, 4, 8, 6, 10, 14, 2, 4, 10, 1, 4, 10, 3, 5, 19, 9, 11, 2, 12, 7,
+    82, 4, 16, 5, 5, 16, 24, 16, 27, 19, 32, 2, 17, 9, 18, 22, 0, 14, 1, 10, 4,
+    5, 17, 9, 3, 5, 8, 51, 22, 3, 20, 10, 18, 2, 18, 16, 9, 19, 20, 5, 17, 3,
+    17, 2, 10, 1, 2, 1, 8, 6, 7, 6, 13, 6, 15, 8, 6, 2, 6, 6, 7, 8, 5, 7, 9, 10,
+    9, 10, 6, 19, 16, 25, 2, 22, 20, 21, 5, 4, 17, 13, 5, 2, 0, 7, 2, 1, 1, 9,
+    15, 7, 0, 3, 4, 0, 14, 2, 3, 4, 15, 2, 1, 0, 10, 16, 4, 8, 16, 10, 3, 5, 11,
+    9, 7, 16, 21, 30, 12, 15, 9, 7, 12, 20, 0, 4, 5, 16, 10, 4, 10, 12, 22, 28,
+    23, 15, 19, 8, 15, 14, 22, 12, 7, 16, 4, 3, 7, 4, 11, 11, 13, 13, 3, 18, 5,
+    13, 11, 3, 1, 1, 5, 9, 5, 21, 6, 6, 3, 9, 11, 7, 5, 23, 2, 0, 0, 0, 11, 7,
+    9, 1, 0, 7, 20, 4, 6, 5, 7, 4, 0, 9, 10, 14, 7, 18, 10, 14, 21, 5, 13, 1, 2,
+    0, 4, 5, 8, 4, 15, 2, 17, 5, 25, 15, 18, 11, 10, 1, 7, 23, 4, 0, 17, 24, 6,
+    4, 6, 16, 20, 7, 2, 3, 8, 20, 14, 6, 17, 2, 6, 1, 6, 13, 11, 7, 4, 4, 0, 2,
+    7, 1, 10, 3, 0, 1, 6, 0, 0, 12, 6, 0, 0, 6, 6, 23, 17, 0, 0, 0, 0, 0, 0, 8,
+    4, 0, 4, 12, 8, 14, 12, 19, 7, 1, 3, 0, 17, 16, 7, 8, 0, 20, 9, 9, 2, 7, 0,
+    11, 16, 5, 2, 6
+  ],
+  "busiestDay": {
+    "date": "2026-03-11",
+    "count": 82
+  },
+  "activeDays": 335,
+  "publicPullRequests": 177,
+  "reposCreated": [
+    {
+      "name": "crawl-tester",
+      "url": "https://github.com/mrepol742/crawl-tester",
+      "createdAt": "2026-12-28",
+      "language": "Java",
+      "description": "Aggressive crawler simulator for load-testing your own site. It finds the sitemap, plans every URL, hits them all in parallel, and compares the first minutes of the run against the last minutes."
+    },
+    {
+      "name": "crawl-guard",
+      "url": "https://github.com/mrepol742/crawl-guard",
+      "createdAt": "2026-12-28",
+      "language": "PHP",
+      "description": "Keeps crawlers from overloading MySQL. No database tables, no settings page."
+    },
+    {
+      "name": "llms-txt-lite",
+      "url": "https://github.com/mrepol742/llms-txt-lite",
+      "createdAt": "2026-12-27",
+      "language": "PHP",
+      "description": "LLMs.txt Lite is a lightweight WordPress plugin that serves an llms.txt file and Markdown copies of your pages, sending AI agents to the clean text version while visitors and search engines keep seeing your normal site."
+    },
+    {
+      "name": "melvin-dotfiles",
+      "url": "https://github.com/mrepol742/melvin-dotfiles",
+      "createdAt": "2026-12-10",
+      "language": "CSS",
+      "description": "Hyprland, waybar, rofi, swaync, kitty, wallust and zsh snapshot files"
+    },
+    {
+      "name": "npm-provenance-badge",
+      "url": "https://github.com/mrepol742/npm-provenance-badge",
+      "createdAt": "2026-10-07",
+      "language": "TypeScript",
+      "description": "A TypeScript library and dynamic SVG badge service for npm provenance coverage."
+    },
+    {
+      "name": "launch-kit",
+      "url": "https://github.com/mrepol742/launch-kit",
+      "createdAt": "2026-10-06",
+      "language": "TypeScript",
+      "description": "A small, framework-independent TypeScript evaluation engine for product launches, private betas, early access, staged rollouts, and separately launched features."
+    },
+    {
+      "name": "next-kit",
+      "url": "https://github.com/mrepol742/next-kit",
+      "createdAt": "2026-10-03",
+      "language": "TypeScript",
+      "description": "Next-Kit is my personal collection of reusable files, configurations, utilities, and project conventions designed to simplify and speed up the setup of my Next.js and web projects."
+    },
+    {
+      "name": "blog",
+      "url": "https://github.com/mrepol742/blog",
+      "createdAt": "2026-09-27",
+      "language": "Astro",
+      "description": "A clean, minimal blog built with EmDash and deployed on Cloudflare Workers with D1 and R2."
+    },
+    {
+      "name": "tools",
+      "url": "https://github.com/mrepol742/tools",
+      "createdAt": "2026-09-22",
+      "language": "TypeScript",
+      "description": "A practical collection of privacy-minded tools for SEO checks, network lookups, developers, and everyday web work."
+    },
+    {
+      "name": "status",
+      "url": "https://github.com/mrepol742/status",
+      "createdAt": "2026-09-11",
+      "language": "TypeScript",
+      "description": "Service availability Monitoring powered by UpTimeRobot"
+    },
+    {
+      "name": "skills",
+      "url": "https://github.com/mrepol742/skills",
+      "createdAt": "2026-08-27",
+      "language": null,
+      "description": null
+    },
+    {
+      "name": "laravel-react-ts-tailwind-template",
+      "url": "https://github.com/mrepol742/laravel-react-ts-tailwind-template",
+      "createdAt": "2026-08-26",
+      "language": "PHP",
+      "description": null
+    },
+    {
+      "name": "magia-vander-bot",
+      "url": "https://github.com/mrepol742/magia-vander-bot",
+      "createdAt": "2026-08-21",
+      "language": "TypeScript",
+      "description": "A lightweight TypeScript Discord bot that answers game questions using RAG."
+    },
+    {
+      "name": "zed-editor-loc-extension",
+      "url": "https://github.com/mrepol742/zed-editor-loc-extension",
+      "createdAt": "2026-07-27",
+      "language": "Python",
+      "description": "A tiny CLI, installed once, usable from any terminal on any project — similar to how git or wc just work everywhere."
+    },
+    {
+      "name": "awww-bing-wallpaper",
+      "url": "https://github.com/mrepol742/awww-bing-wallpaper",
+      "createdAt": "2026-07-05",
+      "language": "Python",
+      "description": "Automatically fetches the daily Bing wallpaper and sets it using `awww`, with multi-monitor support."
+    },
+    {
+      "name": "web-designs",
+      "url": "https://github.com/mrepol742/web-designs",
+      "createdAt": "2026-06-25",
+      "language": "JavaScript",
+      "description": "A collection of responsive web design projects built for brands that need a distinct presence and an effortless user experience."
+    },
+    {
+      "name": "clearflow-community-water-billing",
+      "url": "https://github.com/mrepol742/clearflow-community-water-billing",
+      "createdAt": "2026-06-13",
+      "language": "TypeScript",
+      "description": "View statements, track consumption, and settle your community water bill from one secure place."
+    },
+    {
+      "name": "npm-guard",
+      "url": "https://github.com/mrepol742/npm-guard",
+      "createdAt": "2026-05-15",
+      "language": "Python",
+      "description": "THE NPM Guard Supply Chain Security Daemon."
+    },
+    {
+      "name": "indexnow-notifier",
+      "url": "https://github.com/mrepol742/indexnow-notifier",
+      "createdAt": "2026-05-10",
+      "language": "JavaScript",
+      "description": "A simple tool to notify search engines about new or updated content on your website using the IndexNow protocol."
+    },
+    {
+      "name": "protocol-discussion-platform",
+      "url": "https://github.com/mrepol742/protocol-discussion-platform",
+      "createdAt": "2026-04-02",
+      "language": "PHP",
+      "description": "A content-first discussion platform where users can post structured protocols, create discussion threads, and engage through comments, reviews, and voting — with intelligent search and filtering powered by Typesense."
+    },
+    {
+      "name": "laravel-react-ts-template",
+      "url": "https://github.com/mrepol742/laravel-react-ts-template",
+      "createdAt": "2026-04-02",
+      "language": "PHP",
+      "description": "I did it so you don't have to (with typescript)"
+    },
+    {
+      "name": "amd-ai-developer-program",
+      "url": "https://github.com/mrepol742/amd-ai-developer-program",
+      "createdAt": "2026-03-30",
+      "language": "Python",
+      "description": "A series of courses offered by AMD for it's AI Developer Program."
+    },
+    {
+      "name": "web-surface-scan",
+      "url": "https://github.com/mrepol742/web-surface-scan",
+      "createdAt": "2026-03-28",
+      "language": "TypeScript",
+      "description": "A lightweight developer-focused tool for analyzing a website’s technology stack, integrations, and potential security flaws using automated browser inspection."
+    },
+    {
+      "name": "dj-mixer-console",
+      "url": "https://github.com/mrepol742/dj-mixer-console",
+      "createdAt": "2026-03-15",
+      "language": "TypeScript",
+      "description": "A simple, lightweight and fully offline capable mixer console that showcase Web Audio API capabilities in handling audio streams and real time audio manipulation."
+    },
+    {
+      "name": "llama3-lora-project",
+      "url": "https://github.com/mrepol742/llama3-lora-project",
+      "createdAt": "2026-03-09",
+      "language": "Python",
+      "description": "This project allows you to fine-tune LLaMA 3.2B Instruct using LoRA adapters on CPU."
+    },
+    {
+      "name": "sci-calc",
+      "url": "https://github.com/mrepol742/sci-calc",
+      "createdAt": "2026-02-27",
+      "language": "TypeScript",
+      "description": "A modern scientific calculator built with Next.js and Tailwind CSS. It calculates everything instantly but reveals each answer only after a PayPal payment. Because even 2 + 2 deserves a monetization strategy."
+    },
+    {
+      "name": "valentines-present",
+      "url": "https://github.com/mrepol742/valentines-present",
+      "createdAt": "2026-02-10",
+      "language": "TypeScript",
+      "description": "A simple valentines gift webpage"
+    }
+  ]
+}

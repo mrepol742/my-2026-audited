@@ -1,0 +1,44 @@
+[
+  {
+    "id": "B-01",
+    "year": "2018",
+    "title": "A browser written on a phone",
+    "text": "I started a small open-source Android browser called WebView to learn Java. I wrote it on a phone, in an app named AIDE.",
+    "url": "https://www.webvium.com/about"
+  },
+  {
+    "id": "B-02",
+    "year": "2019",
+    "title": "Rewritten and renamed",
+    "text": "WebView had grown heavy with dependencies, so I rewrote it from scratch and renamed it Webvium.",
+    "url": "https://www.webvium.com/about"
+  },
+  {
+    "id": "B-03",
+    "year": "2020",
+    "title": "A first laptop",
+    "text": "Work moved to Android Studio on my first laptop, and the browser's source code became private.",
+    "url": "https://www.webvium.com/about"
+  },
+  {
+    "id": "B-04",
+    "year": "2021",
+    "title": "Into the app stores",
+    "text": "Webvium reached Google Play, Uptodown, the Samsung Galaxy Store and the Amazon Appstore. The first Webvium VPN, a 7 MB app, followed in December and was later discontinued.",
+    "url": "https://www.webvium.com/about"
+  },
+  {
+    "id": "B-05",
+    "year": "2024",
+    "title": "The plan for Repol Industries",
+    "text": "I planned a separate publisher for my products. Technical difficulties slowed it down.",
+    "url": "https://www.repolindustries.com/about"
+  },
+  {
+    "id": "B-06",
+    "year": "2025",
+    "title": "Ad blocking built in",
+    "text": "Webvium gained built-in ad blocking based on EasyList, and work on browser extensions began.",
+    "url": "https://www.webvium.com/browser/changelog"
+  }
+]

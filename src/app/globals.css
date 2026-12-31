@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
+/* Poster colours: yellow, cobalt, coral and black on plain white. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+  --page: #ffffff;
+  --sheet: #f2f3f7;
+  --ink: #0d0d12;
+  --ink-soft: #50515e;
+  --accent: #2340ff;
+  --night: #0d0d12;
+  /* Same in both modes. Text on these is always --black or white. */
+  --yellow: #ffd21e;
+  --cobalt: #2340ff;
+  --coral: #ff6a4d;
+  --mist: #d5d9ea;
+  --black: #0d0d12;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --page: #101014;
+    --sheet: #1c1c23;
+    --ink: #f5f5f7;
+    --ink-soft: #b7b8c4;
+    --accent: #a3b0ff;
+    --night: #2c2c36;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-page: var(--page);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-accent: var(--accent);
+  --color-night: var(--night);
+  --color-yellow: var(--yellow);
+  --color-cobalt: var(--cobalt);
+  --color-coral: var(--coral);
+  --color-mist: var(--mist);
+  --color-black: var(--black);
+  --font-display: var(--font-sora);
+  --font-sans: var(--font-maven-pro);
+}
+
+@layer base {
+  body { background: var(--page); color: var(--ink); font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.55; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  :target { scroll-margin-top: 1.5rem; }
+  button, summary { cursor: pointer; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: 1.25rem; }
+  .link { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+  .link:hover { text-decoration-thickness: 3px; }
+  .button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0.6rem 1.6rem; font-family: var(--font-display); font-weight: 700; border-radius: 999px; background: var(--ink); color: var(--page); transition: background-color 150ms, color 150ms; }
+  .button:hover { background: var(--cobalt); color: #fff; }
+  .button:disabled { opacity: 0.6; cursor: progress; }
+  .on-yellow :focus-visible { outline-color: var(--black); }
+}
+@media (min-width: 40rem) { .wrap { padding-inline: 2.5rem; } }
+
+/* The year draws itself once, January to December. */
+.wheel-sweep { stroke-dasharray: 1; animation: sweep 1.8s cubic-bezier(0.3, 0, 0.2, 1) both; }
+.wheel-marker { animation: pop 300ms ease-out both; }
+@keyframes sweep { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
